@@ -104,6 +104,7 @@ displayed = [
     "default.frontapp",
     "default.nowplaying",
     "default.usage-codexbar",
+    "default.usage-cliproxy",
     "default.volume",
     "default.battery",
     "default.time"

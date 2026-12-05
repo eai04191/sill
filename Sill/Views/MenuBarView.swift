@@ -135,6 +135,10 @@ struct MenuBarView: View {
             CodexBarUsageWidget()
                 .environmentObject(config)
 
+        case "default.usage-cliproxy":
+            CLIProxyUsageWidget(item: item, manager: CLIProxyUsageManager.shared(for: config))
+                .environmentObject(config)
+
         case "default.volume":
             VolumeWidget()
                 .environmentObject(config)

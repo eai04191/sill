@@ -392,6 +392,27 @@
         }
       }
     },
+    "CLIProxyAPI is not set up" : {
+      "comment" : "VoiceOver: the CLIProxyAPI usage widget without its url or token in the config.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CLIProxyAPIが設定されていません"
+          }
+        }
+      }
+    },
+    "CLIProxyAPI usage" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "CLIProxyAPIの使用量"
+          }
+        }
+      }
+    },
     "CodexBar is not installed" : {
       "comment" : "VoiceOver: the usage widget without CodexBar.",
       "localizations" : {
@@ -429,6 +450,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "お気に入りの曲を読み込めませんでした"
+          }
+        }
+      }
+    },
+    "Could not fetch: %@" : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "取得できませんでした: %@"
           }
         }
       }
@@ -640,12 +671,34 @@
         }
       }
     },
+    "In use" : {
+      "comment" : "The CLIProxyAPI account that the proxy uses now.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用中"
+          }
+        }
+      }
+    },
     "Install it with `brew install --cask codexbar`, open it once to sign in, and quit it." : {
       "localizations" : {
         "ja" : {
           "stringUnit" : {
             "state" : "translated",
             "value" : "`brew install --cask codexbar`でインストールし、一度開いてサインインしてから終了してください。"
+          }
+        }
+      }
+    },
+    "Last fetched %@" : {
+      "comment" : "When the usage of a CLIProxyAPI account was last fetched, e.g. \"Last fetched 10 minutes ago\".",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "%@に取得"
           }
         }
       }
@@ -718,6 +771,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ウィンドウはありません"
+          }
+        }
+      }
+    },
+    "Not fetched yet" : {
+      "comment" : "A CLIProxyAPI account whose usage was never fetched.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "まだ取得していません"
           }
         }
       }
@@ -889,6 +953,16 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "ウィンドウを検索"
+          }
+        }
+      }
+    },
+    "Set `url` and `token` under `[widgets.default.usage-cliproxy]` in the config." : {
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "設定ファイルの`[widgets.default.usage-cliproxy]`に`url`と`token`を書いてください。"
           }
         }
       }
@@ -1199,6 +1273,17 @@
           "stringUnit" : {
             "state" : "translated",
             "value" : "明天"
+          }
+        }
+      }
+    },
+    "Unavailable" : {
+      "comment" : "A CLIProxyAPI account that the proxy cannot use.",
+      "localizations" : {
+        "ja" : {
+          "stringUnit" : {
+            "state" : "translated",
+            "value" : "使用不可"
           }
         }
       }

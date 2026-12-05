@@ -106,6 +106,7 @@ displayed = [
     "default.frontapp",   # frontmost app icon and name; click it for the window switcher (needs AeroSpace)
     "center",
     "default.usage-codexbar", # Claude Code / Codex usage from CodexBar (`brew install --cask codexbar`)
+    "default.usage-cliproxy", # Codex usage of the account CLIProxyAPI uses (see below)
     "default.volume",     # output volume with a slider popup
 ]
 
@@ -114,6 +115,10 @@ show-percentage = true
 
 [widgets.default.frontapp]
 show-icon = true
+
+[widgets.default.usage-cliproxy]
+url = "https://hub.example.ts.net:8317/v0/resource/plugins/cpa-plugin-usage/usage"
+token = "the read-only token of cpa-plugin-usage"
 
 [widgets.default.nowplaying.spotify]
 client-id = "your app's client ID" # show and change Liked Songs while Spotify plays (see below)
@@ -159,6 +164,12 @@ brew install --cask codexbar
 ```
 
 Sill runs `codexbar serve` while the widget is shown, which asks each service for the usage at most every 5 minutes. CodexBar.app does not need to run; if it does, it fetches the usage on its own as well. Sill looks for `codexbar` in `/opt/homebrew/bin` and `/usr/local/bin`, and the widget says so when it is not installed.
+
+## CLIProxyAPI Usage Widget
+
+The CLIProxyAPI usage widget (`default.usage-cliproxy`) shows the Codex rate limits of the account that [CLIProxyAPI](https://github.com/router-for-me/CLIProxyAPI) uses now, from the usage API of its cpa-plugin-usage plugin. Its popup lists every Codex account of the proxy with its plan and windows, marks the one in use, dims the ones the proxy cannot use, and says when an account's last fetch failed.
+
+Set the API's URL and its read-only token under `[widgets.default.usage-cliproxy]` (see the example above); until both are set, the widget shows an icon whose popup says so. Sill reads the API once a minute. The proxy fetches the usage from the service on its own schedule and answers with the last one it fetched, so reading it does not add requests to the service. The widget hides while the API cannot be reached or no account is in use.
 
 ## Where Are the Menu Items?
 

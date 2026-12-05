@@ -33,6 +33,8 @@ extension Logger {
     static let nowPlaying = Logger(subsystem: subsystem, category: "NowPlaying")
     /// The usage widget and the CodexBar server it runs.
     static let usage = Logger(subsystem: subsystem, category: "Usage")
+    /// The CLIProxyAPI usage widget and the usage API it reads.
+    static let cliproxyUsage = Logger(subsystem: subsystem, category: "CLIProxyUsage")
     /// The volume widget.
     static let volume = Logger(subsystem: subsystem, category: "Volume")
     /// The battery widget.
