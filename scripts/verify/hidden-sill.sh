@@ -103,7 +103,7 @@ theme = "system" # system, light, dark
 displayed = [
     "default.frontapp",
     "default.nowplaying",
-    "default.usage",
+    "default.usage-codexbar",
     "default.volume",
     "default.battery",
     "default.time"

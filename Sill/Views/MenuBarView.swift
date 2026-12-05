@@ -131,8 +131,8 @@ struct MenuBarView: View {
             NowPlayingWidget()
                 .environmentObject(config)
 
-        case "default.usage":
-            UsageWidget()
+        case "default.usage-codexbar":
+            CodexBarUsageWidget()
                 .environmentObject(config)
 
         case "default.volume":

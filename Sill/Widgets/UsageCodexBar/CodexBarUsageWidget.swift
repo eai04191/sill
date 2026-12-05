@@ -4,8 +4,8 @@ import SwiftUI
 
 /// Shows the Claude Code and Codex rate limit usage as a logo, a small bar and "10% 2h" per window, from CodexBar
 /// (`brew install --cask codexbar`).
-struct UsageWidget: View {
-    @StateObject private var usageManager = UsageManager.inUse.instance { UsageManager() }
+struct CodexBarUsageWidget: View {
+    @StateObject private var usageManager = CodexBarUsageManager.inUse.instance { CodexBarUsageManager() }
 
     @State private var rect: CGRect = .zero
 
@@ -47,7 +47,7 @@ extension View {
                 }
             )
             .barWidgetButton(label: "Usage", value: value) {
-                MenuBarPopup.show(rect: rect.wrappedValue, id: "usage", providesGlassModules: true) { UsagePopup() }
+                MenuBarPopup.show(rect: rect.wrappedValue, id: "usage-codexbar", providesGlassModules: true) { CodexBarUsagePopup() }
             }
     }
 }

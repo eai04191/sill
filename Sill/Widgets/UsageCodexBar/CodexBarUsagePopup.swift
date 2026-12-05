@@ -2,8 +2,8 @@ import SwiftUI
 
 /// Details of the rate limit usage: each window's progress, reset time and pace, the plan, extra usage and resets,
 /// with links to the usage and status pages.
-struct UsagePopup: View {
-    @StateObject private var usageManager = UsageManager.inUse.instance { UsageManager() }
+struct CodexBarUsagePopup: View {
+    @StateObject private var usageManager = CodexBarUsageManager.inUse.instance { CodexBarUsageManager() }
 
     var body: some View {
         TimelineView(.everyMinute) { context in

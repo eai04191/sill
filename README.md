@@ -105,7 +105,7 @@ displayed = [
     "center",             # widgets between two "center" markers stay at the center of the bar
     "default.frontapp",   # frontmost app icon and name; click it for the window switcher (needs AeroSpace)
     "center",
-    "default.usage",      # Claude Code / Codex usage from CodexBar (`brew install --cask codexbar`)
+    "default.usage-codexbar", # Claude Code / Codex usage from CodexBar (`brew install --cask codexbar`)
     "default.volume",     # output volume with a slider popup
 ]
 
@@ -150,9 +150,9 @@ Clicking the front app widget opens a window switcher, a replacement for Mission
 
 The switcher lists and focuses windows through the [AeroSpace](https://github.com/nikitabobko/AeroSpace) CLI, so it needs AeroSpace running, and no extra permission for Sill. Sill looks for `aerospace` in `/opt/homebrew/bin` and `/usr/local/bin`, and the switcher says so when it is not available.
 
-## Usage Widget
+## CodexBar Usage Widget
 
-The usage widget shows the Claude Code and Codex rate limits from [CodexBar](https://github.com/steipete/CodexBar), and its popup adds each window's pace, the plan, extra usage and links to the usage and status pages. Install CodexBar with Homebrew, open it once to sign in to the services, and quit it:
+The CodexBar usage widget (`default.usage-codexbar`) shows the Claude Code and Codex rate limits from [CodexBar](https://github.com/steipete/CodexBar), and its popup adds each window's pace, the plan, extra usage and links to the usage and status pages. Install CodexBar with Homebrew, open it once to sign in to the services, and quit it:
 
 ```sh
 brew install --cask codexbar

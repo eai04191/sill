@@ -260,9 +260,9 @@ func roundedCompactDuration(_ seconds: TimeInterval) -> String {
 // MARK: - Usage Manager
 
 /// Reads the usage from the CodexBar server this manager runs, and publishes it.
-final class UsageManager: ObservableObject {
+final class CodexBarUsageManager: ObservableObject {
     /// One manager for the usage widgets on the bar and their popup, released with its server once none shows it.
-    static let inUse = SharedWhileInUse<UsageManager>()
+    static let inUse = SharedWhileInUse<CodexBarUsageManager>()
 
     @Published private(set) var report: UsageReport?
     /// Set while CodexBar's CLI is not installed, which the widget says instead of hiding.
