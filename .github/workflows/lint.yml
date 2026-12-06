@@ -35,8 +35,8 @@ jobs:
     env:
       # The linux_amd64 archive of jactionlint, checked against this SHA-256.
       # renovate: datasource=github-release-attachments depName=jdx/jactionlint
-      JACTIONLINT_VERSION: v2.7.0
-      JACTIONLINT_SHA256: a86405db17b2dd04c0b431d07da7c4cc3ff49f13f5b3c0f72d732d72af4bee7a
+      JACTIONLINT_VERSION: v2.7.1
+      JACTIONLINT_SHA256: 4aea8bb6a67b0a08820d6990a9abcede410ceff0b357d51ae6c854840a53fdbb
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
