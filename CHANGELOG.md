@@ -1,5 +1,12 @@
 # Changelog
 
+## 1.0.0
+
+### Features
+
+- **Breaking:** Rename the usage widget to default.usage-codexbar
+- Add default.usage-cliproxy, the Codex usage of CLIProxyAPI's account in use
+
 ## 0.8.1
 
 ### Fixes
